@@ -20,4 +20,5 @@ Here are some ideas to get you started:
 ## Naming Conventions
 - `*-project`: Repositories with this suffix are projects to which great effort is devoted, as they tend to be intricate and well-organized. Submodules are often involved.
 - `prac-*`: This prefix indicates that the repository is for practice only, including hands-on exercises from textbooks, solutions to algorithm problems, etc.
-- `LAB_*`: Repositories with this prefix fall somewhere between the previous two, typically containing a `uestc-lab/`  from my coursework.
+- `uestc-*`: Repos that contains course practices or projects.
+- `LAB_*`: Repositories with this prefix fall somewhere between the previous three, typically containing a `uestc-lab/`  from my coursework.
